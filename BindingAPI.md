@@ -5,6 +5,8 @@ This is the global variable that allows you to use the library
 
 Include the following blob at the end of your main.lua file, adjusting the `local START_FUNC = ` line to match your start function name.
 
+This will be called after BindingAPI loads and render a warning if it does not load.
+
     local START_FUNC = start
     if BindingAPI then START_FUNC(BindingAPI)
     else if not __bindingAPIInit then
