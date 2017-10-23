@@ -24,7 +24,7 @@ This will be called after BindingAPI loads and render a warning if it does not l
 
 ### API_INIT
 ###### `BindingAPI.AddCallback("API_INIT", func, ApiId, ApiId, ApiId, ...)`
-Callback that takes any number of API names as parameters. Called once, after all API names listed are published. Note that this cannot be used to run when BindingAPI initializes. It is recommended that you both add the vanilla callbacks and the mod callbacks in the function calleb by API_INIT, just so you can be sure that your mod doesn't do anything without the required APIs active. You probably want to work it like this, since it could otherwise lead to unwanted behaviour.
+Callback that takes any number of API names as parameters. Called once, after all API names listed are published. Note that this cannot be used to run when BindingAPI initializes. It is recommended that you both add the vanilla callbacks and the mod callbacks in the function called by API_INIT, just so you can be sure that your mod doesn't do anything without the required APIs active. You probably want to work it like this, since it could otherwise lead to unwanted behavior.
 
 ## Functions
 
